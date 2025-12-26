@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="page">
+    <div class="app">
+
+        <!-- ================= SETUP SCREEN ================= -->
+        <section id="setup-screen" class="card">
+            <h1 class="title">Tic Tac Toe</h1>
+
+            <!-- Game Mode -->
+            <div class="toggle-group">
+                <label>Game Mode</label>
+                <div class="toggle">
+                    <button class="toggle-btn active" data-mode="pvp">
+                        Player vs Player
+                    </button>
+                    <button class="toggle-btn" data-mode="ai">
+                        Player vs AI
+                    </button>
+                </div>
+            </div>
+
+            <!-- AI Difficulty -->
+            <div class="toggle-group hidden" id="difficulty-group">
+                <label>AI Difficulty</label>
+                <div class="toggle">
+                    <button class="diff-btn active" data-diff="easy">Easy</button>
+                    <button class="diff-btn" data-diff="medium">Medium</button>
+                    <button class="diff-btn" data-diff="hard">Hard</button>
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary full-width">
+                Start Game
+            </button>
+        </section>
+
+        <!-- ================= GAME SCREEN ================= -->
+        <section id="game-screen" class="hidden">
+
+            <!-- Top Controls -->
+            <div class="top-bar">
+                <button id="restart-btn">Restart</button>
+                <button id="quit-btn" class="danger">Quit</button>
+            </div>
+
+            <!-- Board -->
+            <div class="board-wrapper">
+                <div id="board-container" class="board"></div>
+            </div>
+
+            <!-- Panels -->
+            <div class="panels">
+                <div class="panel">
+                    <button class="panel-header">📊 Scoreboard</button>
+                    <div class="panel-content">
+                        <p id="score-x">X: 0</p>
+                        <p id="score-o">O: 0</p>
+                        <p id="score-draw">Draws: 0</p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <button class="panel-header">📜 Move History</button>
+                    <div class="panel-content">
+                        <ul id="move-history"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Status -->
+            <div id="status" class="status"></div>
+
+        </section>
+
+    </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
